@@ -1,0 +1,9 @@
+visit_id,studio_id,trainer_id,visited_at,service_type,amount
+visit_00001,studio_02,trainer_02,2026-01-01T10:00:00Z,yoga,565.56
+visit_00002,studio_01,trainer_01,2026-01-02T11:00:00Z,strength,2430.61
+visit_00003,studio_01,trainer_01,2026-01-03T15:00:00Z,yoga,-50.00
+visit_00004,studio_01,trainer_02,2026-01-04T12:00:00Z,strength,1824.75
+visit_00005,studio_01,trainer_04,2026-01-05T17:00:00Z,strength,1599.74
+visit_00006,studio_01,trainer_04,2026-01-06T13:00:00Z,pilates,517.03
+visit_00007,studio_01,trainer_03,2026-01-07T13:00:00Z,yoga,907.58
+visit_00008,studio_01,trainer_03,2026-01-08T10:00:00Z,pilates,1495.95

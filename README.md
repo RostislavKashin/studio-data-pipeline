@@ -106,7 +106,7 @@ docker compose exec -T postgres psql -X -U studio -d studio < sql/03_explain.sql
 docker compose --profile test run --rm --build tests
 ```
 
-Unit-тесты можно запустить на Python 3.12 без Docker и PostgreSQL. Чтобы выполнить весь набор локально, запустите PostgreSQL, укажите строку подключения через `TEST_DATABASE_URL` и уберите `-m 'not integration'`. Роли тестов нужно разрешение `CREATE` в указанной базе.
+Unit-тесты можно запустить на Python 3.12 без Docker. Чтобы выполнить весь набор локально, запустите PostgreSQL, укажите строку подключения через `TEST_DATABASE_URL` и уберите `-m 'not integration'`. Роли тестов нужно разрешение `CREATE` в указанной базе.
 
 ```sh
 python3.12 -m venv .venv
